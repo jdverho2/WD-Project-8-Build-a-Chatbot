@@ -1,0 +1,82 @@
+[
+  {
+    "id": "cerave-hydrating-cleanser",
+    "name": "Hydrating Facial Cleanser",
+    "brand": "CeraVe",
+    "category": "Skincare",
+    "description": "A gentle cleanser with ceramides and hyaluronic acid that removes dirt, oil, and makeup without disrupting the skin barrier.",
+    "keywords": ["cleanser", "dry skin", "hydrating", "ceramides"]
+  },
+  {
+    "id": "cerave-moisturizing-cream",
+    "name": "Moisturizing Cream",
+    "brand": "CeraVe",
+    "category": "Skincare",
+    "description": "A rich moisturizer designed to support the skin barrier with ceramides and long-lasting hydration.",
+    "keywords": ["moisturizer", "barrier", "cream", "hydration"]
+  },
+  {
+    "id": "loreal-revitalift-serum",
+    "name": "Revitalift 1.5% Pure Hyaluronic Acid Serum",
+    "brand": "L'Oréal Paris",
+    "category": "Skincare",
+    "description": "A lightweight serum that helps hydrate and visibly plump skin while fitting easily into both morning and evening routines.",
+    "keywords": ["serum", "hyaluronic acid", "plumping", "hydrating"]
+  },
+  {
+    "id": "garnier-vitamin-c",
+    "name": "Vitamin C Brightening Serum Cream",
+    "brand": "Garnier",
+    "category": "Skincare",
+    "description": "A daily moisturizer-serum hybrid aimed at brightening the look of dull skin and evening tone.",
+    "keywords": ["vitamin c", "brightening", "moisturizer", "dull skin"]
+  },
+  {
+    "id": "lancome-genifique",
+    "name": "Advanced Génifique Face Serum",
+    "brand": "Lancôme",
+    "category": "Skincare",
+    "description": "A smoothing serum focused on hydration and radiance, often used after cleansing and before moisturizer.",
+    "keywords": ["radiance", "serum", "luxury", "smooth"]
+  },
+  {
+    "id": "loreal-elvive-shampoo",
+    "name": "Elvive Hyaluron Plump Shampoo",
+    "brand": "L'Oréal Paris",
+    "category": "Haircare",
+    "description": "A shampoo meant to cleanse while helping dehydrated hair feel softer, smoother, and more hydrated.",
+    "keywords": ["shampoo", "haircare", "hyaluron", "hydrating"]
+  },
+  {
+    "id": "garnier-fructis-mask",
+    "name": "Fructis Hair Filler Moisture Repair Mask",
+    "brand": "Garnier",
+    "category": "Haircare",
+    "description": "A treatment mask that targets dry or damaged hair with moisture-focused care after shampooing.",
+    "keywords": ["hair mask", "repair", "damage", "moisture"]
+  },
+  {
+    "id": "loreal-telescopic",
+    "name": "Telescopic Original Mascara",
+    "brand": "L'Oréal Paris",
+    "category": "Makeup",
+    "description": "A lengthening mascara used to define lashes and add a more dramatic eye look.",
+    "keywords": ["mascara", "lashes", "makeup", "eyes"]
+  },
+  {
+    "id": "lancome-idole",
+    "name": "Idôle Eau de Parfum",
+    "brand": "Lancôme",
+    "category": "Fragrance",
+    "description": "A floral fragrance that can be layered into a routine as a finishing touch after skincare or makeup.",
+    "keywords": ["perfume", "fragrance", "floral", "eau de parfum"]
+  },
+  {
+    "id": "cerave-spf",
+    "name": "AM Facial Moisturizing Lotion SPF 30",
+    "brand": "CeraVe",
+    "category": "Skincare",
+    "description": "A daytime moisturizer with SPF that helps hydrate skin and add sun protection as the last morning skincare step.",
+    "keywords": ["spf", "sunscreen", "morning", "daytime"]
+  }
+]

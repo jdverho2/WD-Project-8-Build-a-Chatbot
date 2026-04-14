@@ -1,0 +1,83 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>L'Oréal Routine Builder</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <div class="page-shell">
+    <header class="hero">
+      <div>
+        <p class="eyebrow">AI Beauty Advisor</p>
+        <h1>L'Oréal Product-Aware Routine Builder</h1>
+        <p class="hero-copy">
+          Browse products, build a routine, and ask follow-up questions with a product-aware chatbot.
+        </p>
+      </div>
+      <button id="rtlToggle" class="ghost-btn" type="button" aria-pressed="false">Toggle RTL</button>
+    </header>
+
+    <main class="main-grid">
+      <section class="panel controls-panel">
+        <div class="control-row">
+          <div>
+            <label for="categoryFilter">Category</label>
+            <select id="categoryFilter">
+              <option value="all">All Categories</option>
+            </select>
+          </div>
+          <div>
+            <label for="searchInput">Search</label>
+            <input id="searchInput" type="text" placeholder="Search by name, keyword, or brand" />
+          </div>
+        </div>
+
+        <div class="selected-header">
+          <div>
+            <h2>Selected Products</h2>
+            <p id="selectionCount">0 products selected</p>
+          </div>
+          <button id="clearSelections" class="ghost-btn" type="button">Clear All</button>
+        </div>
+
+        <div id="selectedProducts" class="selected-products empty-state">
+          Select products to build your routine.
+        </div>
+      </section>
+
+      <section class="panel product-panel">
+        <div class="section-title-row">
+          <h2>Products</h2>
+          <span id="resultsCount">0 results</span>
+        </div>
+        <div id="productGrid" class="product-grid"></div>
+      </section>
+
+      <section class="panel chat-panel">
+        <div class="section-title-row">
+          <h2>Routine Chat</h2>
+          <button id="generateRoutine" class="primary-btn" type="button">Generate Routine</button>
+        </div>
+
+        <div id="chatMessages" class="chat-messages" aria-live="polite">
+          <div class="message assistant">
+            <p>Hi! Pick some products, then I’ll build a routine and answer follow-up questions about it.</p>
+          </div>
+        </div>
+
+        <form id="chatForm" class="chat-form">
+          <input id="chatInput" type="text" placeholder="Ask a follow-up question about your routine" autocomplete="off" />
+          <button class="primary-btn" type="submit">Send</button>
+        </form>
+      </section>
+    </main>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
